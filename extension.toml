@@ -4,16 +4,17 @@ version = "0.1.0"
 schema_version = 1
 authors = ["FreeST contributors"]
 description = "Syntax highlighting and language server support for FreeST"
+repository = "https://github.com/rodrigoaraujo9/freest-zed"
 languages = ["languages/freest"]
 
 [lib]
 kind = "Rust"
 version = "0.1.0"
 
-# Zed requires grammar metadata even for a prebuilt local grammar.
 [grammars.freest]
-repository = "file:grammar"
-rev = "local"
+repository = "https://github.com/rodrigoaraujo9/freest-zed.git"
+rev = "1d525f0cb38ad1574c3783cd4640ec4b191417f3"
+path = "grammar"
 
 [language_servers.freest]
 languages = ["FreeST"]
