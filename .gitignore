@@ -1,0 +1,11 @@
+# Cargo and local extension builds
+/target/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd

@@ -1,0 +1,22 @@
+id = "freest"
+name = "FreeST"
+version = "0.1.0"
+schema_version = 1
+authors = ["FreeST contributors"]
+description = "Syntax highlighting and language server support for FreeST"
+languages = ["languages/freest"]
+
+[lib]
+kind = "Rust"
+version = "0.1.0"
+
+# Zed requires grammar metadata even for a prebuilt local grammar.
+[grammars.freest]
+repository = "file:grammar"
+rev = "local"
+
+[language_servers.freest]
+languages = ["FreeST"]
+
+[language_servers.freest.language_ids]
+FreeST = "freest"

@@ -1,0 +1,13 @@
+{
+    "grammars": [
+        {
+            "name": "freest",
+            "scope": "source.freest",
+            "path": ".",
+            "file-types": ["fst", "freest"]
+        }
+    ],
+    "metadata": {
+        "version": "0.1.0"
+    }
+}
